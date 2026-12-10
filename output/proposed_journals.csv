@@ -1,0 +1,7 @@
+source,reason,debit,credit,amount_eur,cash_effect
+B042,Direct debit not yet booked,6420 Car lease,1100 Rabobank EUR,4812.0,-4812.0
+B056,Unidentified receipt,1100 Rabobank EUR,1190 Suspense account,8420.0,8420.0
+B070,Bank interest not yet booked,1100 Rabobank EUR,8410 Interest income,312.55,312.55
+B071,Bank charges not yet booked,6810 Bank charges,1100 Rabobank EUR,186.4,-186.4
+G033,Reverse duplicate of PAY-3060,1100 Rabobank EUR,1600 Accounts payable,6380.0,6380.0
+G028,Correct amount on PAY-3050,1100 Rabobank EUR,1600 Accounts payable,90.0,90.0

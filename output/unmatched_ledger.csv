@@ -1,0 +1,5 @@
+gl_id,posting_date,account,description,reference,batch_id,amount_eur,category
+G033,2026-12-11,1100 Rabobank EUR,Payment Brabant Lab Services,PAY-3060,,-6380.0,Duplicate posting: reverse
+G081,2026-12-31,1100 Rabobank EUR,Receipt Bayern Saatgut GmbH,INV-26-1090,,45300.0,Deposit in transit
+G082,2026-12-31,1100 Rabobank EUR,Payment Zeeland Seed Growers,PAY-3070,,-18750.0,Outstanding payment
+G083,2026-12-31,1100 Rabobank EUR,Payment Rotterdam Freight B.V.,PAY-3071,,-9960.0,Outstanding payment

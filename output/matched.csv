@@ -1,0 +1,68 @@
+rule,bank_ids,gl_ids,bank_amount,gl_amount,difference
+1 Reference and amount,B001,G001,-10349.0,-10349.0,0.0
+1 Reference and amount,B002,G002,-85000.0,-85000.0,0.0
+1 Reference and amount,B003,G003,23537.53,23537.53,0.0
+1 Reference and amount,B004,G004,57284.27,57284.27,0.0
+1 Reference and amount,B005,G008,67835.77,67835.77,0.0
+1 Reference and amount,B007,G006,-5439.84,-5439.84,0.0
+1 Reference and amount,B008,G011,12565.83,12565.83,0.0
+1 Reference and amount,B009,G007,9423.71,9423.71,0.0
+1 Reference and amount,B010,G012,44876.05,44876.05,0.0
+1 Reference and amount,B011,G013,17768.15,17768.15,0.0
+1 Reference and amount,B012,G009,-37423.04,-37423.04,0.0
+1 Reference and amount,B013,G010,-7477.98,-7477.98,0.0
+1 Reference and amount,B015,G014,-38605.94,-38605.94,0.0
+1 Reference and amount,B016,G015,-37403.63,-37403.63,0.0
+1 Reference and amount,B017,G016,-51162.81,-51162.81,0.0
+1 Reference and amount,B018,G018,-16257.08,-16257.08,0.0
+1 Reference and amount,B019,G022,56925.61,56925.61,0.0
+1 Reference and amount,B020,G019,35127.08,35127.08,0.0
+1 Reference and amount,B021,G020,29655.7,29655.7,0.0
+1 Reference and amount,B022,G021,-2851.1,-2851.1,0.0
+1 Reference and amount,B023,G026,12866.18,12866.18,0.0
+1 Reference and amount,B024,G023,-10994.74,-10994.74,0.0
+1 Reference and amount,B025,G024,-6380.0,-6380.0,0.0
+1 Reference and amount,B026,G025,54656.51,54656.51,0.0
+1 Reference and amount,B027,G029,56272.56,56272.56,0.0
+1 Reference and amount,B028,G027,39576.42,39576.42,0.0
+1 Reference and amount,B029,G032,48131.61,48131.61,0.0
+1 Reference and amount,B031,G030,67430.83,67430.83,0.0
+1 Reference and amount,B032,G034,78554.47,78554.47,0.0
+1 Reference and amount,B033,G031,41791.98,41791.98,0.0
+1 Reference and amount,B034,G035,17127.21,17127.21,0.0
+1 Reference and amount,B035,G037,76288.53,76288.53,0.0
+1 Reference and amount,B036,G036,39928.94,39928.94,0.0
+1 Reference and amount,B037,G038,35866.23,35866.23,0.0
+1 Reference and amount,B038,G050,66834.92,66834.92,0.0
+1 Reference and amount,B039,G039,-4575.67,-4575.67,0.0
+1 Reference and amount,B040,G040,-16988.28,-16988.28,0.0
+1 Reference and amount,B043,G049,59593.68,59593.68,0.0
+1 Reference and amount,B044,G051,-22803.56,-22803.56,0.0
+1 Reference and amount,B045,G052,35577.48,35577.48,0.0
+1 Reference and amount,B046,G053,-24840.26,-24840.26,0.0
+1 Reference and amount,B047,G054,10356.84,10356.84,0.0
+1 Reference and amount,B048,G055,91543.74,91543.74,0.0
+1 Reference and amount,B049,G057,37602.08,37602.08,0.0
+1 Reference and amount,B050,G056,-70000.0,-70000.0,0.0
+1 Reference and amount,B051,G058,88033.17,88033.17,0.0
+1 Reference and amount,B052,G059,-48175.58,-48175.58,0.0
+1 Reference and amount,B053,G060,-29804.33,-29804.33,0.0
+1 Reference and amount,B054,G061,52386.54,52386.54,0.0
+1 Reference and amount,B057,G063,-10076.25,-10076.25,0.0
+1 Reference and amount,B058,G067,9379.06,9379.06,0.0
+1 Reference and amount,B059,G064,75807.57,75807.57,0.0
+1 Reference and amount,B060,G065,-45851.36,-45851.36,0.0
+1 Reference and amount,B061,G066,-431250.0,-431250.0,0.0
+1 Reference and amount,B062,G070,54983.41,54983.41,0.0
+1 Reference and amount,B063,G068,45514.69,45514.69,0.0
+1 Reference and amount,B064,G069,78795.16,78795.16,0.0
+1 Reference and amount,B065,G071,14743.99,14743.99,0.0
+1 Reference and amount,B066,G072,65534.21,65534.21,0.0
+1 Reference and amount,B068,G079,91153.54,91153.54,0.0
+1 Reference and amount,B069,G080,-262400.0,-262400.0,0.0
+2 Batch total,B041,"G041, G042, G043, G044, G045, G046, G047, G048",-199553.5,-199553.5,0.0
+2 Batch total,B067,"G073, G074, G075, G076, G077, G078",-143089.32,-143089.32,0.0
+3 Amount and date window,B006,G005,73909.2,73909.2,0.0
+3 Amount and date window,B014,G017,61386.96,61386.96,0.0
+3 Amount and date window,B055,G062,70379.52,70379.52,0.0
+4 Posting error (corrected by journal),B030,G028,-12450.0,-12540.0,90.0

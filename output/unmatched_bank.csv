@@ -1,0 +1,5 @@
+bank_id,booking_date,description,reference,amount_eur,balance_eur,category,offset_account
+B042,2026-12-15,Incasso LeasePlan Nederland car lease,DD-LP-1226,-4812.0,1997897.64,Direct debit not yet booked,6420 Car lease
+B056,2026-12-22,SEPA credit transfer unknown remitter,,8420.0,2256166.96,Unidentified receipt,1190 Suspense account
+B070,2026-12-31,Rente december,INT-2612,312.55,1799724.21,Bank interest not yet booked,8410 Interest income
+B071,2026-12-31,Kosten zakelijk betalen december,FEE-2612,-186.4,1799537.81,Bank charges not yet booked,6810 Bank charges

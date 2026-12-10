@@ -1,0 +1,16 @@
+Reconciliation statement,EUR
+"Balance per bank statement, 31 Dec 2026",1799537.81
+Add: deposits in transit,45300.0
+Less: outstanding payments,-28710.0
+Adjusted bank balance,1816127.81
+,
+"Balance per cash ledger, 31 Dec 2026",1805923.66
+Adjust: Direct debit not yet booked,-4812.0
+Adjust: Unidentified receipt,8420.0
+Adjust: Bank interest not yet booked,312.55
+Adjust: Bank charges not yet booked,-186.4
+Adjust: Reverse duplicate of PAY-3060,6380.0
+Adjust: Correct amount on PAY-3050,90.0
+Adjusted ledger balance,1816127.81
+,
+Unexplained difference,0.0
