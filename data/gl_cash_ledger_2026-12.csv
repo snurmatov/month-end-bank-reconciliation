@@ -1,0 +1,84 @@
+gl_id,posting_date,account,description,reference,batch_id,amount_eur
+G001,2026-12-01,1100 Rabobank EUR,Payment KPN Zakelijk,PAY-3007,,-10349.00
+G002,2026-12-01,1100 Rabobank EUR,Rent December,RENT-2612,,-85000.00
+G003,2026-12-02,1100 Rabobank EUR,Receipt Murcia Fresh S.L.,INV-26-1003,,23537.53
+G004,2026-12-02,1100 Rabobank EUR,Receipt Holland Fresh Growers B.V.,INV-26-1007,,57284.27
+G005,2026-12-02,1100 Rabobank EUR,Receipt Nordic Veg AB,INV-26-1030,,73909.20
+G006,2026-12-02,1100 Rabobank EUR,Payment Rotterdam Freight B.V.,PAY-3004,,-5439.84
+G007,2026-12-03,1100 Rabobank EUR,Receipt Holland Fresh Growers B.V.,INV-26-1013,,9423.71
+G008,2026-12-03,1100 Rabobank EUR,Receipt Vlaamse Tuinbouw NV,INV-26-1026,,67835.77
+G009,2026-12-03,1100 Rabobank EUR,Payment Rotterdam Freight B.V.,PAY-3009,,-37423.04
+G010,2026-12-03,1100 Rabobank EUR,Payment PackPro Benelux B.V.,PAY-3014,,-7477.98
+G011,2026-12-04,1100 Rabobank EUR,Receipt Murcia Fresh S.L.,INV-26-1002,,12565.83
+G012,2026-12-04,1100 Rabobank EUR,Receipt Rhein Gemusebau GmbH,INV-26-1032,,44876.05
+G013,2026-12-04,1100 Rabobank EUR,Receipt Rhein Gemusebau GmbH,INV-26-1036,,17768.15
+G014,2026-12-04,1100 Rabobank EUR,Payment DHL Freight Netherlands,PAY-3003,,-38605.94
+G015,2026-12-04,1100 Rabobank EUR,Payment Naktuinbouw,PAY-3008,,-37403.63
+G016,2026-12-04,1100 Rabobank EUR,Payment Noord-Holland Teelt B.V.,PAY-3012,,-51162.81
+G017,2026-12-05,1100 Rabobank EUR,Receipt Nordic Veg AB,INV-26-1006,,61386.96
+G018,2026-12-07,1100 Rabobank EUR,Payment Brabant Lab Services,PAY-3010,,-16257.08
+G019,2026-12-08,1100 Rabobank EUR,Receipt Swiss Gemuse AG,INV-26-1020,,35127.08
+G020,2026-12-08,1100 Rabobank EUR,Receipt Brabant Kwekerij B.V.,INV-26-1038,,29655.70
+G021,2026-12-08,1100 Rabobank EUR,Payment Eneco Zakelijk,PAY-3016,,-2851.10
+G022,2026-12-09,1100 Rabobank EUR,Receipt Almeria Horticola S.A.,INV-26-1011,,56925.61
+G023,2026-12-09,1100 Rabobank EUR,Payment DHL Freight Netherlands,PAY-3005,,-10994.74
+G024,2026-12-09,1100 Rabobank EUR,Payment Brabant Lab Services,PAY-3060,,-6380.00
+G025,2026-12-10,1100 Rabobank EUR,Receipt Westland Glasshouse Growers B.V.,INV-26-1008,,54656.51
+G026,2026-12-10,1100 Rabobank EUR,Receipt Tashkent Agro LLC,INV-26-1012,,12866.18
+G027,2026-12-10,1100 Rabobank EUR,Receipt Pole Ogrodnicze Sp. z o.o.,INV-26-1031,,39576.42
+G028,2026-12-10,1100 Rabobank EUR,Payment Agrotech Machines B.V.,PAY-3050,,-12540.00
+G029,2026-12-11,1100 Rabobank EUR,Receipt Almeria Horticola S.A.,INV-26-1017,,56272.56
+G030,2026-12-11,1100 Rabobank EUR,Receipt Bayern Saatgut GmbH,INV-26-1025,,67430.83
+G031,2026-12-11,1100 Rabobank EUR,Receipt Vlaamse Tuinbouw NV,INV-26-1034,,41791.98
+G032,2026-12-11,1100 Rabobank EUR,Receipt Westland Glasshouse Growers B.V.,INV-26-1037,,48131.61
+G033,2026-12-11,1100 Rabobank EUR,Payment Brabant Lab Services,PAY-3060,,-6380.00
+G034,2026-12-12,1100 Rabobank EUR,Receipt Rhein Gemusebau GmbH,INV-26-1033,,78554.47
+G035,2026-12-14,1100 Rabobank EUR,Receipt Pole Ogrodnicze Sp. z o.o.,INV-26-1009,,17127.21
+G036,2026-12-15,1100 Rabobank EUR,Receipt Rhein Gemusebau GmbH,INV-26-1001,,39928.94
+G037,2026-12-15,1100 Rabobank EUR,Receipt Nordic Veg AB,INV-26-1016,,76288.53
+G038,2026-12-15,1100 Rabobank EUR,Receipt Vlaamse Tuinbouw NV,INV-26-1023,,35866.23
+G039,2026-12-15,1100 Rabobank EUR,Payment KPN Zakelijk,PAY-3006,,-4575.67
+G040,2026-12-15,1100 Rabobank EUR,Payment Agrotech Machines B.V.,PAY-3015,,-16988.28
+G041,2026-12-15,1100 Rabobank EUR,Payment Kenya Highland Seeds Ltd,BATCH-1215-01,BATCH-1215,-39183.05
+G042,2026-12-15,1100 Rabobank EUR,Payment Noord-Holland Teelt B.V.,BATCH-1215-02,BATCH-1215,-28455.48
+G043,2026-12-15,1100 Rabobank EUR,Payment Kenya Highland Seeds Ltd,BATCH-1215-03,BATCH-1215,-21699.08
+G044,2026-12-15,1100 Rabobank EUR,Payment PackPro Benelux B.V.,BATCH-1215-04,BATCH-1215,-15516.45
+G045,2026-12-15,1100 Rabobank EUR,Payment Rotterdam Freight B.V.,BATCH-1215-05,BATCH-1215,-22238.51
+G046,2026-12-15,1100 Rabobank EUR,Payment Eneco Zakelijk,BATCH-1215-06,BATCH-1215,-14527.27
+G047,2026-12-15,1100 Rabobank EUR,Payment Rotterdam Freight B.V.,BATCH-1215-07,BATCH-1215,-25302.67
+G048,2026-12-15,1100 Rabobank EUR,Payment Rotterdam Freight B.V.,BATCH-1215-08,BATCH-1215,-32630.99
+G049,2026-12-16,1100 Rabobank EUR,Receipt Rhein Gemusebau GmbH,INV-26-1029,,59593.68
+G050,2026-12-16,1100 Rabobank EUR,Receipt Rhein Gemusebau GmbH,INV-26-1040,,66834.92
+G051,2026-12-16,1100 Rabobank EUR,Payment KPN Zakelijk,PAY-3011,,-22803.56
+G052,2026-12-17,1100 Rabobank EUR,Receipt Almaty Greenhouse LLP,INV-26-1028,,35577.48
+G053,2026-12-17,1100 Rabobank EUR,Payment Lombardia Sementi S.r.l.,PAY-3002,,-24840.26
+G054,2026-12-18,1100 Rabobank EUR,Receipt Pole Ogrodnicze Sp. z o.o.,INV-26-1004,,10356.84
+G055,2026-12-18,1100 Rabobank EUR,Receipt Westland Glasshouse Growers B.V.,INV-26-1021,,91543.74
+G056,2026-12-18,1100 Rabobank EUR,Corporate income tax instalment,VPB-2612,,-70000.00
+G057,2026-12-19,1100 Rabobank EUR,Receipt Murcia Fresh S.L.,INV-26-1039,,37602.08
+G058,2026-12-21,1100 Rabobank EUR,Receipt Holland Fresh Growers B.V.,INV-26-1015,,88033.17
+G059,2026-12-21,1100 Rabobank EUR,Payment Brabant Lab Services,PAY-3001,,-48175.58
+G060,2026-12-21,1100 Rabobank EUR,Payment DHL Freight Netherlands,PAY-3013,,-29804.33
+G061,2026-12-22,1100 Rabobank EUR,Receipt Almaty Greenhouse LLP,INV-26-1014,,52386.54
+G062,2026-12-22,1100 Rabobank EUR,Receipt Tashkent Agro LLC,INV-26-1018,,70379.52
+G063,2026-12-23,1100 Rabobank EUR,Payment Naktuinbouw,PAY-3017,,-10076.25
+G064,2026-12-24,1100 Rabobank EUR,Receipt Holland Fresh Growers B.V.,INV-26-1022,,75807.57
+G065,2026-12-24,1100 Rabobank EUR,Payment Zeeland Seed Growers,PAY-3018,,-45851.36
+G066,2026-12-24,1100 Rabobank EUR,Net payroll December,PAYROLL-2612,,-431250.00
+G067,2026-12-25,1100 Rabobank EUR,Receipt Pole Ogrodnicze Sp. z o.o.,INV-26-1005,,9379.06
+G068,2026-12-25,1100 Rabobank EUR,Receipt Swiss Gemuse AG,INV-26-1024,,45514.69
+G069,2026-12-25,1100 Rabobank EUR,Receipt Almaty Greenhouse LLP,INV-26-1027,,78795.16
+G070,2026-12-26,1100 Rabobank EUR,Receipt Brabant Kwekerij B.V.,INV-26-1010,,54983.41
+G071,2026-12-28,1100 Rabobank EUR,Receipt Almeria Horticola S.A.,INV-26-1019,,14743.99
+G072,2026-12-28,1100 Rabobank EUR,Receipt Almaty Greenhouse LLP,INV-26-1041,,65534.21
+G073,2026-12-29,1100 Rabobank EUR,Payment Lombardia Sementi S.r.l.,BATCH-1229-01,BATCH-1229,-30115.17
+G074,2026-12-29,1100 Rabobank EUR,Payment Rotterdam Freight B.V.,BATCH-1229-02,BATCH-1229,-9596.88
+G075,2026-12-29,1100 Rabobank EUR,Payment DHL Freight Netherlands,BATCH-1229-03,BATCH-1229,-15511.38
+G076,2026-12-29,1100 Rabobank EUR,Payment Zeeland Seed Growers,BATCH-1229-04,BATCH-1229,-39604.94
+G077,2026-12-29,1100 Rabobank EUR,Payment Kenya Highland Seeds Ltd,BATCH-1229-05,BATCH-1229,-19945.12
+G078,2026-12-29,1100 Rabobank EUR,Payment Rotterdam Freight B.V.,BATCH-1229-06,BATCH-1229,-28315.83
+G079,2026-12-30,1100 Rabobank EUR,Receipt Pole Ogrodnicze Sp. z o.o.,INV-26-1035,,91153.54
+G080,2026-12-30,1100 Rabobank EUR,Payroll taxes November,LH-2611,,-262400.00
+G081,2026-12-31,1100 Rabobank EUR,Receipt Bayern Saatgut GmbH,INV-26-1090,,45300.00
+G082,2026-12-31,1100 Rabobank EUR,Payment Zeeland Seed Growers,PAY-3070,,-18750.00
+G083,2026-12-31,1100 Rabobank EUR,Payment Rotterdam Freight B.V.,PAY-3071,,-9960.00

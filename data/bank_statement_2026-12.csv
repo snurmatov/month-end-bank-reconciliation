@@ -1,0 +1,72 @@
+bank_id,booking_date,description,reference,amount_eur,balance_eur
+B001,2026-12-01,SEPA payment KPN Zakelijk,PAY-3007,-10349.00,1409651.00
+B002,2026-12-01,"Rent December, Venlo warehouse",RENT-2612,-85000.00,1324651.00
+B003,2026-12-02,SEPA credit transfer Murcia Fresh S.L.,INV-26-1003,23537.53,1348188.53
+B004,2026-12-02,SEPA credit transfer Holland Fresh Growers B.V.,INV-26-1007,57284.27,1405472.80
+B005,2026-12-02,SEPA credit transfer Vlaamse Tuinbouw NV,INV-26-1026,67835.77,1473308.57
+B006,2026-12-02,SEPA credit transfer Nordic Veg AB,,73909.20,1547217.77
+B007,2026-12-02,SEPA payment Rotterdam Freight B.V.,PAY-3004,-5439.84,1541777.93
+B008,2026-12-03,SEPA credit transfer Murcia Fresh S.L.,INV-26-1002,12565.83,1554343.76
+B009,2026-12-03,SEPA credit transfer Holland Fresh Growers B.V.,INV-26-1013,9423.71,1563767.47
+B010,2026-12-03,SEPA credit transfer Rhein Gemusebau GmbH,INV-26-1032,44876.05,1608643.52
+B011,2026-12-03,SEPA credit transfer Rhein Gemusebau GmbH,INV-26-1036,17768.15,1626411.67
+B012,2026-12-03,SEPA payment Rotterdam Freight B.V.,PAY-3009,-37423.04,1588988.63
+B013,2026-12-03,SEPA payment PackPro Benelux B.V.,PAY-3014,-7477.98,1581510.65
+B014,2026-12-04,SEPA credit transfer Nordic Veg AB,,61386.96,1642897.61
+B015,2026-12-04,SEPA payment DHL Freight Netherlands,PAY-3003,-38605.94,1604291.67
+B016,2026-12-04,SEPA payment Naktuinbouw,PAY-3008,-37403.63,1566888.04
+B017,2026-12-04,SEPA payment Noord-Holland Teelt B.V.,PAY-3012,-51162.81,1515725.23
+B018,2026-12-07,SEPA payment Brabant Lab Services,PAY-3010,-16257.08,1499468.15
+B019,2026-12-08,SEPA credit transfer Almeria Horticola S.A.,INV-26-1011,56925.61,1556393.76
+B020,2026-12-08,SEPA credit transfer Swiss Gemuse AG,INV-26-1020,35127.08,1591520.84
+B021,2026-12-08,SEPA credit transfer Brabant Kwekerij B.V.,INV-26-1038,29655.70,1621176.54
+B022,2026-12-08,SEPA payment Eneco Zakelijk,PAY-3016,-2851.10,1618325.44
+B023,2026-12-09,SEPA credit transfer Tashkent Agro LLC,INV-26-1012,12866.18,1631191.62
+B024,2026-12-09,SEPA payment DHL Freight Netherlands,PAY-3005,-10994.74,1620196.88
+B025,2026-12-09,SEPA payment Brabant Lab Services,PAY-3060,-6380.00,1613816.88
+B026,2026-12-10,SEPA credit transfer Westland Glasshouse Growers B.V.,INV-26-1008,54656.51,1668473.39
+B027,2026-12-10,SEPA credit transfer Almeria Horticola S.A.,INV-26-1017,56272.56,1724745.95
+B028,2026-12-10,SEPA credit transfer Pole Ogrodnicze Sp. z o.o.,INV-26-1031,39576.42,1764322.37
+B029,2026-12-10,SEPA credit transfer Westland Glasshouse Growers B.V.,INV-26-1037,48131.61,1812453.98
+B030,2026-12-10,SEPA payment Agrotech Machines B.V.,PAY-3050,-12450.00,1800003.98
+B031,2026-12-11,SEPA credit transfer Bayern Saatgut GmbH,INV-26-1025,67430.83,1867434.81
+B032,2026-12-11,SEPA credit transfer Rhein Gemusebau GmbH,INV-26-1033,78554.47,1945989.28
+B033,2026-12-11,SEPA credit transfer Vlaamse Tuinbouw NV,INV-26-1034,41791.98,1987781.26
+B034,2026-12-14,SEPA credit transfer Pole Ogrodnicze Sp. z o.o.,INV-26-1009,17127.21,2004908.47
+B035,2026-12-14,SEPA credit transfer Nordic Veg AB,INV-26-1016,76288.53,2081197.00
+B036,2026-12-15,SEPA credit transfer Rhein Gemusebau GmbH,INV-26-1001,39928.94,2121125.94
+B037,2026-12-15,SEPA credit transfer Vlaamse Tuinbouw NV,INV-26-1023,35866.23,2156992.17
+B038,2026-12-15,SEPA credit transfer Rhein Gemusebau GmbH,INV-26-1040,66834.92,2223827.09
+B039,2026-12-15,SEPA payment KPN Zakelijk,PAY-3006,-4575.67,2219251.42
+B040,2026-12-15,SEPA payment Agrotech Machines B.V.,PAY-3015,-16988.28,2202263.14
+B041,2026-12-15,SEPA batch payment BATCH-1215 (8 items),BATCH-1215,-199553.50,2002709.64
+B042,2026-12-15,Incasso LeasePlan Nederland car lease,DD-LP-1226,-4812.00,1997897.64
+B043,2026-12-16,SEPA credit transfer Rhein Gemusebau GmbH,INV-26-1029,59593.68,2057491.32
+B044,2026-12-16,SEPA payment KPN Zakelijk,PAY-3011,-22803.56,2034687.76
+B045,2026-12-17,SEPA credit transfer Almaty Greenhouse LLP,INV-26-1028,35577.48,2070265.24
+B046,2026-12-17,SEPA payment Lombardia Sementi S.r.l.,PAY-3002,-24840.26,2045424.98
+B047,2026-12-18,SEPA credit transfer Pole Ogrodnicze Sp. z o.o.,INV-26-1004,10356.84,2055781.82
+B048,2026-12-18,SEPA credit transfer Westland Glasshouse Growers B.V.,INV-26-1021,91543.74,2147325.56
+B049,2026-12-18,SEPA credit transfer Murcia Fresh S.L.,INV-26-1039,37602.08,2184927.64
+B050,2026-12-18,Belastingdienst vennootschapsbelasting,VPB-2612,-70000.00,2114927.64
+B051,2026-12-21,SEPA credit transfer Holland Fresh Growers B.V.,INV-26-1015,88033.17,2202960.81
+B052,2026-12-21,SEPA payment Brabant Lab Services,PAY-3001,-48175.58,2154785.23
+B053,2026-12-21,SEPA payment DHL Freight Netherlands,PAY-3013,-29804.33,2124980.90
+B054,2026-12-22,SEPA credit transfer Almaty Greenhouse LLP,INV-26-1014,52386.54,2177367.44
+B055,2026-12-22,SEPA credit transfer Tashkent Agro LLC,,70379.52,2247746.96
+B056,2026-12-22,SEPA credit transfer unknown remitter,,8420.00,2256166.96
+B057,2026-12-23,SEPA payment Naktuinbouw,PAY-3017,-10076.25,2246090.71
+B058,2026-12-24,SEPA credit transfer Pole Ogrodnicze Sp. z o.o.,INV-26-1005,9379.06,2255469.77
+B059,2026-12-24,SEPA credit transfer Holland Fresh Growers B.V.,INV-26-1022,75807.57,2331277.34
+B060,2026-12-24,SEPA payment Zeeland Seed Growers,PAY-3018,-45851.36,2285425.98
+B061,2026-12-24,Salaries December,PAYROLL-2612,-431250.00,1854175.98
+B062,2026-12-25,SEPA credit transfer Brabant Kwekerij B.V.,INV-26-1010,54983.41,1909159.39
+B063,2026-12-25,SEPA credit transfer Swiss Gemuse AG,INV-26-1024,45514.69,1954674.08
+B064,2026-12-25,SEPA credit transfer Almaty Greenhouse LLP,INV-26-1027,78795.16,2033469.24
+B065,2026-12-28,SEPA credit transfer Almeria Horticola S.A.,INV-26-1019,14743.99,2048213.23
+B066,2026-12-28,SEPA credit transfer Almaty Greenhouse LLP,INV-26-1041,65534.21,2113747.44
+B067,2026-12-29,SEPA batch payment BATCH-1229 (6 items),BATCH-1229,-143089.32,1970658.12
+B068,2026-12-30,SEPA credit transfer Pole Ogrodnicze Sp. z o.o.,INV-26-1035,91153.54,2061811.66
+B069,2026-12-30,Belastingdienst loonheffing,LH-2611,-262400.00,1799411.66
+B070,2026-12-31,Rente december,INT-2612,312.55,1799724.21
+B071,2026-12-31,Kosten zakelijk betalen december,FEE-2612,-186.40,1799537.81
